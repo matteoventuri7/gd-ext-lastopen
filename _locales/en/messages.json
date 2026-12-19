@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Last opened"
+  },
+  "extDescription": {
+    "message": "Shows in Google Drive when you last opened a file and which page you reached (PDF and Word in preview)."
+  },
+  "pageShort": {
+    "message": "p."
+  },
+  "pageOf": {
+    "message": "$ARG1$ of $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Last opened: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Page reached: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Last opened (extension)"
+  },
+  "detailsLastOpened": {
+    "message": "Last opened"
+  },
+  "detailsPage": {
+    "message": "Page reached"
+  },
+  "detailsNotRecorded": {
+    "message": "Not recorded yet"
+  },
+  "toastResume": {
+    "message": "You were on page $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Go"
+  },
+  "toastClose": {
+    "message": "Close"
+  },
+  "toastCantJump": {
+    "message": "Couldn't jump there: scroll to page $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Recently opened"
+  },
+  "popupSearch": {
+    "message": "Search by name…"
+  },
+  "popupEmpty": {
+    "message": "No files recorded yet. Open a PDF or Word file in the Google Drive preview."
+  },
+  "popupCount": {
+    "message": "Files: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Clear all data"
+  },
+  "popupClearConfirm": {
+    "message": "Delete all recorded dates and pages? This cannot be undone."
+  }
+}

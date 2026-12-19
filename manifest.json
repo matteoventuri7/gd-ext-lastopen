@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Drive · Ultima apertura",
+  "name": "__MSG_extName__",
   "short_name": "GD LastOpen",
-  "version": "1.0.0",
-  "description": "Mostra su Google Drive quando hai aperto l'ultima volta un file e a che pagina eri arrivato (PDF e Word in anteprima).",
+  "version": "1.1.0",
+  "description": "__MSG_extDescription__",
+  "default_locale": "en",
   "permissions": ["storage"],
   "host_permissions": ["https://drive.google.com/*"],
   "icons": {
@@ -13,7 +14,7 @@
     "128": "icons/128.png"
   },
   "action": {
-    "default_title": "Drive · Ultima apertura",
+    "default_title": "__MSG_extName__",
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/16.png",
@@ -27,6 +28,7 @@
       "run_at": "document_idle",
       "js": [
         "src/shared/parse.js",
+        "src/shared/i18n.js",
         "src/shared/storage.js",
         "src/content/selectors.js",
         "src/content/resume.js",

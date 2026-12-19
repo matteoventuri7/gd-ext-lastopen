@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Última abertura"
+  },
+  "extDescription": {
+    "message": "Mostra no Google Drive quando você abriu um arquivo pela última vez e em que página parou (PDF e Word na visualização)."
+  },
+  "pageShort": {
+    "message": "pág."
+  },
+  "pageOf": {
+    "message": "$ARG1$ de $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Última abertura: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Página alcançada: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Última abertura (extensão)"
+  },
+  "detailsLastOpened": {
+    "message": "Última abertura"
+  },
+  "detailsPage": {
+    "message": "Página alcançada"
+  },
+  "detailsNotRecorded": {
+    "message": "Ainda não registrada"
+  },
+  "toastResume": {
+    "message": "Você parou na página $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Ir"
+  },
+  "toastClose": {
+    "message": "Fechar"
+  },
+  "toastCantJump": {
+    "message": "Não foi possível pular: role até a página $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Abertos recentemente"
+  },
+  "popupSearch": {
+    "message": "Pesquisar por nome…"
+  },
+  "popupEmpty": {
+    "message": "Nenhum arquivo registrado. Abra um PDF ou Word na visualização do Google Drive."
+  },
+  "popupCount": {
+    "message": "Arquivos: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Apagar todos os dados"
+  },
+  "popupClearConfirm": {
+    "message": "Apagar todas as datas e páginas registradas? Esta ação não pode ser desfeita."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Dernière ouverture"
+  },
+  "extDescription": {
+    "message": "Affiche dans Google Drive quand vous avez ouvert un fichier pour la dernière fois et à quelle page vous vous étiez arrêté (PDF et Word en aperçu)."
+  },
+  "pageShort": {
+    "message": "p."
+  },
+  "pageOf": {
+    "message": "$ARG1$ sur $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Dernière ouverture : $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Page atteinte : $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Dernière ouverture (extension)"
+  },
+  "detailsLastOpened": {
+    "message": "Dernière ouverture"
+  },
+  "detailsPage": {
+    "message": "Page atteinte"
+  },
+  "detailsNotRecorded": {
+    "message": "Pas encore enregistrée"
+  },
+  "toastResume": {
+    "message": "Vous étiez à la page $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Aller"
+  },
+  "toastClose": {
+    "message": "Fermer"
+  },
+  "toastCantJump": {
+    "message": "Impossible d'y aller automatiquement : faites défiler jusqu'à la page $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Ouvertures récentes"
+  },
+  "popupSearch": {
+    "message": "Rechercher par nom…"
+  },
+  "popupEmpty": {
+    "message": "Aucun fichier enregistré. Ouvrez un PDF ou un fichier Word dans l'aperçu de Google Drive."
+  },
+  "popupCount": {
+    "message": "Fichiers : $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Effacer toutes les données"
+  },
+  "popupClearConfirm": {
+    "message": "Supprimer toutes les dates et pages enregistrées ? Cette action est irréversible."
+  }
+}

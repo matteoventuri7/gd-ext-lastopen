@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Ostatnie otwarcie"
+  },
+  "extDescription": {
+    "message": "Pokazuje w Dysku Google, kiedy plik był ostatnio otwierany i na której stronie przerwano czytanie (PDF i Word w podglądzie)."
+  },
+  "pageShort": {
+    "message": "s."
+  },
+  "pageOf": {
+    "message": "$ARG1$ z $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Ostatnie otwarcie: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Osiągnięta strona: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Ostatnie otwarcie (rozszerzenie)"
+  },
+  "detailsLastOpened": {
+    "message": "Ostatnie otwarcie"
+  },
+  "detailsPage": {
+    "message": "Osiągnięta strona"
+  },
+  "detailsNotRecorded": {
+    "message": "Jeszcze nie zapisano"
+  },
+  "toastResume": {
+    "message": "Ostatnio na stronie $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Przejdź"
+  },
+  "toastClose": {
+    "message": "Zamknij"
+  },
+  "toastCantJump": {
+    "message": "Nie udało się przejść: przewiń do strony $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Ostatnio otwierane"
+  },
+  "popupSearch": {
+    "message": "Szukaj według nazwy…"
+  },
+  "popupEmpty": {
+    "message": "Brak zapisanych plików. Otwórz plik PDF lub Word w podglądzie Dysku Google."
+  },
+  "popupCount": {
+    "message": "Pliki: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Usuń wszystkie dane"
+  },
+  "popupClearConfirm": {
+    "message": "Usunąć wszystkie zapisane daty i strony? Tej operacji nie można cofnąć."
+  }
+}

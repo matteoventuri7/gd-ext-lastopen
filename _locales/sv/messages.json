@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Senast öppnad"
+  },
+  "extDescription": {
+    "message": "Visar i Google Drive när du senast öppnade en fil och vilken sida du kom till (pdf och Word i förhandsgranskning)."
+  },
+  "pageShort": {
+    "message": "s."
+  },
+  "pageOf": {
+    "message": "$ARG1$ av $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Senast öppnad: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Nådd sida: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Senast öppnad (tillägg)"
+  },
+  "detailsLastOpened": {
+    "message": "Senast öppnad"
+  },
+  "detailsPage": {
+    "message": "Nådd sida"
+  },
+  "detailsNotRecorded": {
+    "message": "Inte registrerad än"
+  },
+  "toastResume": {
+    "message": "Du var på sida $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Gå"
+  },
+  "toastClose": {
+    "message": "Stäng"
+  },
+  "toastCantJump": {
+    "message": "Kunde inte hoppa: scrolla till sida $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Senast öppnade"
+  },
+  "popupSearch": {
+    "message": "Sök efter namn…"
+  },
+  "popupEmpty": {
+    "message": "Inga filer registrerade än. Öppna en pdf eller Word-fil i Google Drives förhandsgranskning."
+  },
+  "popupCount": {
+    "message": "Filer: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Rensa alla data"
+  },
+  "popupClearConfirm": {
+    "message": "Radera alla registrerade datum och sidor? Det går inte att ångra."
+  }
+}

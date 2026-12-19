@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Zuletzt geöffnet"
+  },
+  "extDescription": {
+    "message": "Zeigt in Google Drive, wann du eine Datei zuletzt geöffnet hast und bis zu welcher Seite du gekommen bist (PDF und Word in der Vorschau)."
+  },
+  "pageShort": {
+    "message": "S."
+  },
+  "pageOf": {
+    "message": "$ARG1$ von $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Zuletzt geöffnet: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Erreichte Seite: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Zuletzt geöffnet (Erweiterung)"
+  },
+  "detailsLastOpened": {
+    "message": "Zuletzt geöffnet"
+  },
+  "detailsPage": {
+    "message": "Erreichte Seite"
+  },
+  "detailsNotRecorded": {
+    "message": "Noch nicht erfasst"
+  },
+  "toastResume": {
+    "message": "Du warst auf Seite $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Springen"
+  },
+  "toastClose": {
+    "message": "Schließen"
+  },
+  "toastCantJump": {
+    "message": "Springen nicht möglich: scrolle zu Seite $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Zuletzt geöffnete Dateien"
+  },
+  "popupSearch": {
+    "message": "Nach Name suchen…"
+  },
+  "popupEmpty": {
+    "message": "Noch keine Dateien erfasst. Öffne ein PDF oder eine Word-Datei in der Google-Drive-Vorschau."
+  },
+  "popupCount": {
+    "message": "Dateien: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Alle Daten löschen"
+  },
+  "popupClearConfirm": {
+    "message": "Alle gespeicherten Daten und Seiten löschen? Dies kann nicht rückgängig gemacht werden."
+  }
+}

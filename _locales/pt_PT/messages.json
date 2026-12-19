@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Última abertura"
+  },
+  "extDescription": {
+    "message": "Mostra no Google Drive quando abriu um ficheiro pela última vez e em que página ficou (PDF e Word em pré-visualização)."
+  },
+  "pageShort": {
+    "message": "pág."
+  },
+  "pageOf": {
+    "message": "$ARG1$ de $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Última abertura: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Página alcançada: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Última abertura (extensão)"
+  },
+  "detailsLastOpened": {
+    "message": "Última abertura"
+  },
+  "detailsPage": {
+    "message": "Página alcançada"
+  },
+  "detailsNotRecorded": {
+    "message": "Ainda não registada"
+  },
+  "toastResume": {
+    "message": "Ficou na página $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Ir"
+  },
+  "toastClose": {
+    "message": "Fechar"
+  },
+  "toastCantJump": {
+    "message": "Não foi possível saltar: desloque-se até à página $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Abertos recentemente"
+  },
+  "popupSearch": {
+    "message": "Pesquisar por nome…"
+  },
+  "popupEmpty": {
+    "message": "Nenhum ficheiro registado. Abra um PDF ou Word na pré-visualização do Google Drive."
+  },
+  "popupCount": {
+    "message": "Ficheiros: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Apagar todos os dados"
+  },
+  "popupClearConfirm": {
+    "message": "Apagar todas as datas e páginas registadas? Esta ação não pode ser desfeita."
+  }
+}

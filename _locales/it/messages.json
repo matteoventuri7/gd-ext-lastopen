@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Ultima apertura"
+  },
+  "extDescription": {
+    "message": "Mostra su Google Drive quando hai aperto l'ultima volta un file e a che pagina eri arrivato (PDF e Word in anteprima)."
+  },
+  "pageShort": {
+    "message": "p."
+  },
+  "pageOf": {
+    "message": "$ARG1$ di $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Ultima apertura: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Pagina raggiunta: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Ultima apertura (estensione)"
+  },
+  "detailsLastOpened": {
+    "message": "Ultima apertura"
+  },
+  "detailsPage": {
+    "message": "Pagina raggiunta"
+  },
+  "detailsNotRecorded": {
+    "message": "Non ancora registrata"
+  },
+  "toastResume": {
+    "message": "Eri arrivato a pagina $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Vai"
+  },
+  "toastClose": {
+    "message": "Chiudi"
+  },
+  "toastCantJump": {
+    "message": "Non riesco a saltare: scorri fino a pagina $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Ultime aperture"
+  },
+  "popupSearch": {
+    "message": "Cerca per nome…"
+  },
+  "popupEmpty": {
+    "message": "Nessun file registrato. Apri un PDF o un Word in anteprima su Google Drive."
+  },
+  "popupCount": {
+    "message": "File: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Cancella tutti i dati"
+  },
+  "popupClearConfirm": {
+    "message": "Cancellare tutte le date e le pagine registrate? L'operazione non si può annullare."
+  }
+}

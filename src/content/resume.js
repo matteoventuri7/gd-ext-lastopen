@@ -2,7 +2,8 @@
 (function (root) {
   'use strict';
 
-  const { S, q, qa, debug } = root.GDLO.sel;
+  const { S, qa, debug } = root.GDLO.sel;
+  const { t, pageOf } = root.GDLO.i18n;
 
   let toast = null;
   let hideTimer = null;
@@ -17,7 +18,7 @@
     const viewer = root.GDLO.tracker.findViewerRoot() || document.body;
 
     // 1) Input del numero di pagina.
-    const input = q(S.pageInput, viewer);
+    const input = root.GDLO.tracker.findPageInput(viewer);
     if (input) {
       input.focus();
       const w = input.ownerDocument.defaultView;
@@ -48,7 +49,7 @@
 
   function offer(rec) {
     hide();
-    const pageText = 'pagina ' + rec.p + (rec.n ? ' di ' + rec.n : '');
+    const pageText = pageOf(rec);
     // Nel documento del viewer (iframe) se c'è, così resta sopra l'anteprima.
     const viewer = root.GDLO.tracker.findViewerRoot();
     const doc = (viewer && viewer.ownerDocument) || document;
@@ -56,26 +57,26 @@
     toast.className = 'gdlo-toast';
     toast.setAttribute('role', 'status');
 
-    const msg = document.createElement('span');
-    msg.textContent = 'Eri arrivato a ' + pageText;
+    const msg = doc.createElement('span');
+    msg.textContent = t('toastResume', pageText);
 
-    const go = document.createElement('button');
+    const go = doc.createElement('button');
     go.type = 'button';
     go.className = 'gdlo-toast-go';
-    go.textContent = 'Vai';
+    go.textContent = t('toastGo');
     go.addEventListener('click', () => {
       if (goToPage(rec.p)) {
         hide();
       } else {
-        msg.textContent = 'Non riesco a saltare: scorri fino a ' + pageText;
+        msg.textContent = t('toastCantJump', pageText);
         go.remove();
       }
     });
 
-    const close = document.createElement('button');
+    const close = doc.createElement('button');
     close.type = 'button';
     close.className = 'gdlo-toast-close';
-    close.setAttribute('aria-label', 'Chiudi');
+    close.setAttribute('aria-label', t('toastClose'));
     close.textContent = '×';
     close.addEventListener('click', hide);
 

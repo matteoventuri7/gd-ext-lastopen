@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Última apertura"
+  },
+  "extDescription": {
+    "message": "Muestra en Google Drive cuándo abriste un archivo por última vez y en qué página te quedaste (PDF y Word en vista previa)."
+  },
+  "pageShort": {
+    "message": "pág."
+  },
+  "pageOf": {
+    "message": "$ARG1$ de $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Última apertura: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Página alcanzada: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Última apertura (extensión)"
+  },
+  "detailsLastOpened": {
+    "message": "Última apertura"
+  },
+  "detailsPage": {
+    "message": "Página alcanzada"
+  },
+  "detailsNotRecorded": {
+    "message": "Aún no registrada"
+  },
+  "toastResume": {
+    "message": "Te quedaste en la página $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Ir"
+  },
+  "toastClose": {
+    "message": "Cerrar"
+  },
+  "toastCantJump": {
+    "message": "No se pudo saltar: desplázate hasta la página $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Abiertos recientemente"
+  },
+  "popupSearch": {
+    "message": "Buscar por nombre…"
+  },
+  "popupEmpty": {
+    "message": "No hay archivos registrados. Abre un PDF o un Word en la vista previa de Google Drive."
+  },
+  "popupCount": {
+    "message": "Archivos: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Borrar todos los datos"
+  },
+  "popupClearConfirm": {
+    "message": "¿Borrar todas las fechas y páginas registradas? Esta acción no se puede deshacer."
+  }
+}

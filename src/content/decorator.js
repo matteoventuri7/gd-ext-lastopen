@@ -4,6 +4,7 @@
 
   const { S, q, isVisible, debug } = root.GDLO.sel;
   const parse = root.GDLO.parse;
+  const { t, locale, pageOf } = root.GDLO.i18n;
 
   const ID_OK = /^[A-Za-z0-9_-]{20,}$/;
   const cache = {}; // id -> record
@@ -29,14 +30,14 @@
   }
 
   function badgeText(rec) {
-    const page = parse.formatPage(rec);
-    return '🕘 ' + parse.formatRelative(rec.t) + (page ? ' · ' + page : '');
+    const page = parse.formatPage(rec, t('pageShort'));
+    return '🕘 ' + parse.formatRelative(rec.t, null, locale) + (page ? ' · ' + page : '');
   }
 
   function badgeTitle(rec) {
-    let t = 'Ultima apertura: ' + parse.formatFull(rec.t);
-    if (rec.p) t += '\nPagina raggiunta: ' + rec.p + (rec.n ? ' di ' + rec.n : '');
-    return t;
+    let s = t('tooltipLastOpened', parse.formatFull(rec.t, locale));
+    if (rec.p) s += '\n' + t('tooltipPage', pageOf(rec));
+    return s;
   }
 
   function decorateItem(el) {
@@ -81,8 +82,9 @@
       let d;
       try { d = f.contentDocument; } catch (_) { continue; }
       if (!d || !d.body) continue;
-      const h = Array.from(d.querySelectorAll(S.headings))
-        .find((e) => S.detailsAnchorHeading.test(e.textContent.trim()));
+      const heads = Array.from(d.querySelectorAll(S.headings));
+      const h = heads.find((e) => S.detailsAnchorHeading.test(e.textContent.trim())) ||
+        heads.find((e) => e.tagName === 'H2');
       if (h && h.parentElement && h.parentElement.parentElement) {
         return { doc: d, parent: h.parentElement.parentElement, before: h.parentElement };
       }
@@ -138,15 +140,14 @@
     box.textContent = '';
     const head = doc.createElement('div');
     head.className = 'gdlo-details-head';
-    head.textContent = 'Ultima apertura (estensione)';
+    head.textContent = t('detailsHeading');
     box.appendChild(head);
     if (!rec) {
-      box.appendChild(row(doc, 'Ultima apertura', 'Non ancora registrata'));
+      box.appendChild(row(doc, t('detailsLastOpened'), t('detailsNotRecorded')));
       return;
     }
-    box.appendChild(row(doc, 'Ultima apertura', parse.formatFull(rec.t)));
-    box.appendChild(row(doc, 'Pagina raggiunta',
-      rec.p ? rec.p + (rec.n ? ' di ' + rec.n : '') : '—'));
+    box.appendChild(row(doc, t('detailsLastOpened'), parse.formatFull(rec.t, locale)));
+    box.appendChild(row(doc, t('detailsPage'), rec.p ? pageOf(rec) : '—'));
     debug('dettagli aggiornati', id);
   }
 

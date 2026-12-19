@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Drive · Laatst geopend"
+  },
+  "extDescription": {
+    "message": "Toont in Google Drive wanneer je een bestand voor het laatst hebt geopend en tot welke pagina je was gekomen (pdf en Word in voorbeeld)."
+  },
+  "pageShort": {
+    "message": "p."
+  },
+  "pageOf": {
+    "message": "$ARG1$ van $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tooltipLastOpened": {
+    "message": "Laatst geopend: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tooltipPage": {
+    "message": "Bereikte pagina: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "detailsHeading": {
+    "message": "Laatst geopend (extensie)"
+  },
+  "detailsLastOpened": {
+    "message": "Laatst geopend"
+  },
+  "detailsPage": {
+    "message": "Bereikte pagina"
+  },
+  "detailsNotRecorded": {
+    "message": "Nog niet vastgelegd"
+  },
+  "toastResume": {
+    "message": "Je was bij pagina $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastGo": {
+    "message": "Ga"
+  },
+  "toastClose": {
+    "message": "Sluiten"
+  },
+  "toastCantJump": {
+    "message": "Kan niet springen: scrol naar pagina $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupTitle": {
+    "message": "Recent geopend"
+  },
+  "popupSearch": {
+    "message": "Zoeken op naam…"
+  },
+  "popupEmpty": {
+    "message": "Nog geen bestanden vastgelegd. Open een pdf of Word-bestand in het voorbeeld van Google Drive."
+  },
+  "popupCount": {
+    "message": "Bestanden: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupClear": {
+    "message": "Alle gegevens wissen"
+  },
+  "popupClearConfirm": {
+    "message": "Alle vastgelegde datums en pagina's wissen? Dit kan niet ongedaan worden gemaakt."
+  }
+}

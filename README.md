@@ -5,6 +5,8 @@ Estensione per Chrome ed Edge (Manifest V3) che su **Google Drive** mostra:
 - **quando hai aperto l'ultima volta** un file: un badge nell'elenco (es. `🕘 ieri 22:00 · p. 34/120`) e una sezione nel pannello **Dettagli**;
 - **a che pagina eri arrivato** nei PDF e nei Word aperti in anteprima su Drive. Quando riapri il file compare l'avviso "Eri arrivato a pagina N — Vai".
 
+**Lingue**: inglese (predefinita), italiano, francese, tedesco, spagnolo, portoghese (Portogallo e Brasile), olandese, polacco e svedese. La lingua segue quella dell'interfaccia di Chrome, e anche le date sono nel formato di quella lingua. Il contatore di pagina del viewer di Drive viene riconosciuto in tutte queste lingue.
+
 I dati restano in `chrome.storage.sync`: si sincronizzano tra i tuoi PC con lo stesso account Chrome e non vengono inviati altrove. Il popup dell'estensione elenca gli ultimi file aperti, con una ricerca e il pulsante per cancellare tutti i dati.
 
 ## Installazione
@@ -21,13 +23,16 @@ I dati restano in `chrome.storage.sync`: si sincronizzano tra i tuoi PC con lo s
 
 ## Sviluppo
 ```powershell
-node --test tests/parse.test.mjs
+node --test tests/parse.test.mjs tests/locales.test.mjs
+node scripts/build-locales.mjs            # rigenera _locales/ dopo aver modificato le traduzioni
 node scripts/check-manifest.mjs
 powershell -File scripts/make-icons.ps1   # rigenera le icone
 ```
 
 Struttura:
 - `src/shared/parse.js`: funzioni pure (ID dagli URL, contatore pagine, date). Sono le funzioni coperte dai test.
+- `scripts/build-locales.mjs`: **unica fonte delle traduzioni**. Genera `_locales/<lingua>/messages.json`; per aggiungere una lingua basta aggiungere una voce alla tabella e rigenerare.
+- `src/shared/i18n.js`: `t(chiave, valori)` sopra `chrome.i18n`.
 - `src/shared/storage.js`: lettura e scrittura su `chrome.storage.sync`, con pulizia automatica dei record più vecchi.
 - `src/content/tracker.js`: rileva il file aperto e la pagina corrente.
 - `src/content/decorator.js`: badge nell'elenco e sezione nel pannello Dettagli.

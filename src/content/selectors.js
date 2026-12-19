@@ -32,21 +32,13 @@
       '[role="dialog"] h1',
     ],
     // Contatore di pagina del viewer ("Pagina 3 / 120").
-    // Nel viewer attuale è un input con aria-label "Pagina 1 di 19" e value "1".
+    // Nel viewer attuale è un input con aria-label "Pagina 1 di 19" / "Page 1 of 19"
+    // e value "1": si accettano solo gli input il cui aria-label è un contatore.
     pageCounter: [
-      'input[aria-label^="Pagina " i]',
-      'input[aria-label^="Page " i]',
+      'input[aria-label]',
       '.ndfHFb-c4YZDc-DARUcf-NnAfwf-j4LONd',
       '.ndfHFb-c4YZDc-DARUcf-NnAfwf',
       '[aria-live]',
-    ],
-    // Input in cui si scrive il numero di pagina (se il viewer ne ha uno).
-    pageInput: [
-      'input[aria-label^="Pagina " i]',
-      'input[aria-label^="Page " i]',
-      'input[aria-label*="agin" i]',
-      'input[aria-label*="page" i]',
-      'input[type="number"]',
     ],
     // Elementi pagina renderizzati (per la stima tramite scroll e per "Vai").
     pageElements: [
@@ -68,10 +60,11 @@
     // Pannello Dettagli (Drive 2025+): contenuto in un iframe stesso-origine /odp/embed.
     detailsFrame: ['iframe[src*="/odp/embed"]'],
     // Sezione prima della quale inserire la nostra ("Chi ha accesso").
-    detailsAnchorHeading: /^(chi ha accesso|who has access)$/i,
+    // (in più lingue; se non c'è corrispondenza si usa il primo h2 del pannello).
+    detailsAnchorHeading: /^(chi ha accesso|who has access|qui a accès|wer hat zugriff|quién tiene acceso|quem tem acesso|wie heeft toegang|kto ma dostęp|vem har åtkomst)$/i,
     // Intestazioni da cui riconoscere il pannello Dettagli (versioni precedenti).
     headings: '[role="heading"], h1, h2, h3, h4',
-    detailsHeadingText: /^(dettagli|dettagli file|details|file details|informazioni sul file)$/i,
+    detailsHeadingText: /^(dettagli|dettagli file|details|file details|détails|einzelheiten|detalles|detalhes|szczegóły|detaljer)$/i,
     detailsPanel: ['[role="complementary"]', 'aside', '[role="region"]'],
   };
 

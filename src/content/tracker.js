@@ -100,12 +100,21 @@
     if (el.tagName === 'INPUT') {
       // value = pagina corrente, aria-label = "Pagina X di Y" (per il totale).
       const lab = parse.parsePageCounter(el.getAttribute('aria-label'));
+      if (!lab) return null; // es. zoom "100%": non è il contatore
       const v = parseInt(el.value, 10);
-      if (v >= 1) return { page: v, total: lab ? Math.max(lab.total, v) : null };
+      if (v >= 1 && v <= lab.total) return { page: v, total: lab.total };
       return lab;
     }
     return parse.parsePageCounter(el.textContent) ||
       parse.parsePageCounter(el.getAttribute && el.getAttribute('aria-label'));
+  }
+
+  /** Input del numero di pagina: quello con aria-label tipo "Pagina 1 di 19" in qualsiasi lingua. */
+  function findPageInput(viewer) {
+    for (const el of viewer.querySelectorAll('input[aria-label]')) {
+      if (parse.parsePageCounter(el.getAttribute('aria-label'))) return el;
+    }
+    return null;
   }
 
   function readPage(viewer) {
@@ -221,5 +230,5 @@
   }
 
   root.GDLO = root.GDLO || {};
-  root.GDLO.tracker = { start, tick, readPage, findViewerRoot };
+  root.GDLO.tracker = { start, tick, readPage, findViewerRoot, findPageInput };
 })(globalThis);
