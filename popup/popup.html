@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Drive · Ultima apertura</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Ultime aperture</h1>
+    <input id="search" type="search" placeholder="Cerca per nome…" aria-label="Cerca per nome">
+  </header>
+  <ul id="list"></ul>
+  <p id="empty" hidden>Nessun file registrato. Apri un PDF o un Word in anteprima su Google Drive.</p>
+  <footer>
+    <span id="count"></span>
+    <button id="clear" type="button">Cancella tutti i dati</button>
+  </footer>
+  <script src="../src/shared/parse.js"></script>
+  <script src="../src/shared/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

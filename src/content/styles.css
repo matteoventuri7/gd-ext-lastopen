@@ -1,0 +1,56 @@
+.gdlo-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border-radius: 10px;
+  /* Colori neutri: vanno bene sia con il tema chiaro sia con quello scuro di Drive. */
+  background: rgba(26, 115, 232, .14);
+  color: inherit;
+  font: 500 11px/16px "Google Sans", Roboto, Arial, sans-serif;
+  white-space: nowrap;
+  vertical-align: middle;
+  pointer-events: auto;
+}
+
+.gdlo-details {
+  margin: 16px 0 8px;
+  padding: 12px 16px;
+  border-top: 1px solid rgba(128, 128, 128, .35);
+  font: 400 13px/20px "Google Sans", Roboto, Arial, sans-serif;
+  color: inherit;
+}
+.gdlo-details-head {
+  font: 500 16px/24px "Google Sans", Roboto, Arial, sans-serif;
+  margin-bottom: 8px;
+}
+.gdlo-details-row { margin-bottom: 8px; }
+.gdlo-details-label { font-size: 12px; opacity: .72; }
+.gdlo-details-value { opacity: 1; }
+
+.gdlo-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 88px;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px 10px 18px;
+  border-radius: 8px;
+  background: #323232;
+  color: #fff;
+  font: 400 14px/20px "Google Sans", Roboto, Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .35);
+}
+.gdlo-toast button {
+  border: 0;
+  background: transparent;
+  color: #8ab4f8;
+  font: 500 14px/20px "Google Sans", Roboto, Arial, sans-serif;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.gdlo-toast button:hover { background: rgba(255, 255, 255, .08); }
+.gdlo-toast .gdlo-toast-close { color: #bdc1c6; font-size: 18px; }
